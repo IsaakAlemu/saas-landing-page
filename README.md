@@ -2,7 +2,7 @@
 
 A responsive SaaS landing page rebuilt from a Figma design, with an interactive dashboard preview.
 
-**Live demo:** LIVE_URL_HERE
+**Live demo:** https://saas-landing-page-nine-puce.vercel.app
 
 ![Landing page screenshot](design/screenshot.png)
 
